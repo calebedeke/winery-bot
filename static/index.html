@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Escarpment Ridge Estate Winery (Demo)</title>
+  <style>
+    body { margin: 0; font-family: Georgia, "Times New Roman", serif; color: #2b2220; background: #fbf8f4; }
+    .demo-bar { background: #222; color: #fff; text-align: center; font: 13px system-ui, sans-serif; padding: 8px 16px; }
+    header { padding: 20px 32px; display: flex; justify-content: space-between; align-items: center; }
+    header b { font-size: 20px; letter-spacing: .5px; color: #6b1d2f; }
+    nav a { margin-left: 22px; color: #2b2220; text-decoration: none; font-size: 15px; }
+    .hero { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; padding: 0 32px;
+      background: linear-gradient(rgba(40,15,20,.45), rgba(40,15,20,.55)),
+        linear-gradient(135deg, #7a2d3b 0%, #b5835a 55%, #6f8f4e 100%); color: #fff; }
+    .hero h1 { font-size: clamp(32px, 6vw, 58px); margin: 0 0 12px; font-weight: normal; }
+    .hero p { font-size: 19px; max-width: 560px; line-height: 1.5; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; padding: 48px 32px; max-width: 1100px; margin: 0 auto; }
+    .card { background: #fff; padding: 24px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+    .card h3 { margin-top: 0; color: #6b1d2f; }
+    footer { text-align: center; padding: 30px 16px; font: 13px system-ui, sans-serif; color: #777; }
+    @media (max-width: 600px) { nav { display: none; } header, .hero, .cards { padding-left: 16px; padding-right: 16px; } }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">Demo site for a fictional winery. Try the chat assistant in the bottom-right corner →</div>
+  <header><b>ESCARPMENT RIDGE</b><nav><a href="#">Visit</a><a href="#">Wines</a><a href="#">Events</a><a href="#">Club</a></nav></header>
+  <section class="hero">
+    <h1>Estate wines from the Niagara Escarpment</h1>
+    <p>Tastings, vineyard walks and icewine, twenty minutes from St. Catharines.</p>
+  </section>
+  <section class="cards">
+    <div class="card"><h3>Tastings</h3><p>Classic, Reserve and Icewine flights, served daily in our tasting room and Barrel Room.</p></div>
+    <div class="card"><h3>Vineyard Walk</h3><p>A guided hour through the vines and crush pad, followed by a tasting.</p></div>
+    <div class="card"><h3>Ridge Club</h3><p>Three curated shipments a year, plus member perks and the Harvest Dinner.</p></div>
+  </section>
+  <footer>Escarpment Ridge Estate Winery is a fictional business. Demo built by Caleb Edeke.</footer>
+
+  <script src="/static/widget.js" data-api=""></script>
+</body>
+</html>
